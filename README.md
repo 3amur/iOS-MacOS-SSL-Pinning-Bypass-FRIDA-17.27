@@ -4,6 +4,8 @@ A Frida-based script for assessing SSL/TLS certificate pinning implementations i
 
 This project explores different certificate-validation and trust-handling implementations across Apple's networking ecosystem and commonly used third-party frameworks.
 
+<img width="1600" height="971" alt="iOS_SSL-PinningBypass-POC" src="https://github.com/user-attachments/assets/d7775374-3326-4217-a28d-21d0899cad29" />
+
 ## Overview
 
 SSL/TLS certificate pinning is a security mechanism that allows applications to restrict the certificates or public keys they trust when establishing secure connections.
@@ -23,6 +25,7 @@ The script attempts to interact with multiple networking and TLS implementations
 - **Apple Security Framework** — SSL/TLS-related functions.
 - **CoreTLS** — Selected lower-level trust functions.
 - **BoringSSL** — Custom certificate-verification functionality.
+
 
 Implementation availability and behavior may vary depending on the application, operating system, framework version, architecture, and runtime environment.
 
