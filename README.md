@@ -4,7 +4,7 @@ A Frida-based script for assessing SSL/TLS certificate pinning implementations i
 
 This project explores different certificate-validation and trust-handling implementations across Apple's networking ecosystem and commonly used third-party frameworks.
 
-<img width="1600" height="971" alt="iOS_SSL-PinningBypass-POC" src="https://github.com/user-attachments/assets/d7775374-3326-4217-a28d-21d0899cad29" />
+<img width="1600" height="965" alt="Bypass pinning (macOS   iOS) - POC" src="https://github.com/user-attachments/assets/8e08b0af-0db7-4b0d-a80e-c51bcbb44799" />
 
 ## Overview
 
